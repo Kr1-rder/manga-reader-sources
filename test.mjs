@@ -6,7 +6,8 @@ const index = JSON.parse(fs.readFileSync(new URL('./index.json', import.meta.url
 for (const s of index.sources) {
   const source = (await import(`./${s.file}`)).default;
   assert.equal(source.id, s.id);
-  for (const k of ['name', 'baseUrl', 'popular', 'latest', 'search', 'novel', 'chapter']) assert(source[k], `${s.id}: ${k}`);
+  assert(source.baseUrl || source.configure, `${s.id}: baseUrl`);
+  for (const k of ['name', 'popular', 'latest', 'search', 'novel', 'chapter']) assert(source[k], `${s.id}: ${k}`);
 }
 
 const md = (await import('./mangadex.js')).default;

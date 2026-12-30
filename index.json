@@ -1,6 +1,47 @@
 {
   "name": "MangaReader sources",
   "sources": [
-    { "id": "mangadex", "name": "MangaDex", "lang": "en", "version": "1.0.0", "file": "mangadex.js" }
+    {
+      "id": "mangadex",
+      "name": "MangaDex",
+      "lang": "en",
+      "version": "1.0.0",
+      "file": "mangadex.js"
+    },
+    {
+      "id": "komga",
+      "name": "Komga",
+      "lang": "all",
+      "version": "1.0.0",
+      "file": "komga.js"
+    },
+    {
+      "id": "lanraragi",
+      "name": "LANraragi",
+      "lang": "all",
+      "version": "1.0.0",
+      "file": "lanraragi.js"
+    },
+    {
+      "id": "peppercarrot",
+      "name": "Pepper&Carrot",
+      "lang": "en",
+      "version": "1.0.0",
+      "file": "peppercarrot.js"
+    },
+    {
+      "id": "xkcd",
+      "name": "xkcd",
+      "lang": "en",
+      "version": "1.0.0",
+      "file": "xkcd.js"
+    },
+    {
+      "id": "digitalcomicmuseum",
+      "name": "Digital Comic Museum",
+      "lang": "en",
+      "version": "1.0.0",
+      "file": "digitalcomicmuseum.js"
+    }
   ]
 }

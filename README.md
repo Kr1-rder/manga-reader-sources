@@ -11,6 +11,13 @@ The repository must be public, or the app can't read it:
 | Source | What it reads | Adult titles |
 |---|---|---|
 | MangaDex | English chapters through the public MangaDex API | Left out (only "safe" and "suggestive") |
+| Komga | Your own Komga server | Whatever is on your server |
+| LANraragi | Your own LANraragi server | Whatever is on your server |
+| Pepper&Carrot | David Revoy's webcomic (CC BY 4.0) | None |
+| xkcd | Randall Munroe's webcomic (CC BY-NC 2.5) | None |
+| Digital Comic Museum | Public-domain golden age comics. **Not tested against the real site** | None intended |
+
+Komga and LANraragi need their server address (and key) in the source's settings, and don't work in the web version of the app.
 
 Limits: MangaDex chapters can't be saved for offline reading (its page links expire).
 

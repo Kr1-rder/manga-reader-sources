@@ -1,0 +1,6 @@
+{
+  "name": "MangaReader sources",
+  "sources": [
+    { "id": "mangadex", "name": "MangaDex", "lang": "en", "version": "1.0.0", "file": "mangadex.js" }
+  ]
+}
